@@ -1,0 +1,121 @@
+* {
+  margin: 0px;
+  border: 0px;
+}
+main {
+  margin-top: 100px;
+}
+.container {
+  /* height: 100vh; */
+
+  width: 100%;
+  /* background-color: red; */
+  display: flex;
+  /* justify-content: center; */
+  /* align-items: center; */
+}
+.blog {
+  /* height: 100vh; */
+  padding: 2rem;
+  /* text-wrap: balance; */
+  text-align: justify;
+
+  width: 90%;
+  /* background-color: green; */
+}
+/* .par {
+  text-align: justify;
+} */
+.div {
+  /* height: 55vh; */
+  width: 85%;
+  position: fixed;
+  bottom: 20px;
+  right: 150px;
+}
+.p {
+  /* height: 50vh; */
+  background-color: rgb(241, 238, 238);
+  border-radius: 2rem;
+  box-shadow: 5px 5px 10px 3px rgb(0, 0, 0, 0.2);
+}
+
+.box {
+  height: 100px;
+  width: 100px;
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+.btn {
+  height: 7vmin;
+  width: 9vmin;
+  border-radius: 10px;
+  background-color: rgb(179, 173, 173);
+  box-shadow: 5px 5px 10px 3px rgb(0, 0, 0, 0.2);
+  transition: 0.5s;
+}
+.btn:hover {
+  transform: translate(-3px, -3px);
+}
+.btn:active {
+  transform: translate(0vmin, 0vmin);
+}
+
+.hide_text_editor {
+  display: none;
+}
+
+#blogForm {
+  /* width: 70%; */
+  display: flex;
+  gap: 1vmin;
+  padding: 1vmin;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* align-items: center; */
+}
+/* .text {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+.sub_btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5vmin;
+}
+.submit {
+  height: 7vmin;
+  width: 9vmin;
+  border-radius: 10px;
+  background-color: rgb(179, 173, 173);
+  box-shadow: 5px 5px 10px 3px rgb(0, 0, 0, 0.2);
+  transition: 0.5s;
+}
+.submit:hover {
+  transform: translate(-2px, -2px);
+}
+.submit:active {
+  transform: translate(0vmin, 0vmin);
+}
+.prev {
+  height: 7vmin;
+  width: 9vmin;
+  border-radius: 10px;
+  background-color: rgb(179, 173, 173);
+  box-shadow: 5px 5px 10px 3px rgb(0, 0, 0, 0.2);
+  transition: 0.5s;
+}
+.prev:hover {
+  transform: translate(-2px, -2px);
+}
+.prev:hover:active {
+  transform: translate(0vmin, 0vmin);
+}

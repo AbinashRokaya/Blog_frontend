@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+main {
+  margin-top: 100px;
+}
+.container {
+  /* height: 30vh; */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  /* flex-direction: ro; */
+  /* background-color: red; */
+}
+.mul_box {
+  width: 100%;
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-right: 2rem;
+}
+.blog {
+  text-align: justify;
+  background-color: rgb(207, 204, 204);
+  /* border: 1px solid black; */
+  border-radius: 0.5rem;
+  padding: 1rem;
+  width: 100%;
+  margin: 2rem;
+}
+.box {
+  /* margin-right: 2rem; */
+  height: 5vmin;
+  width: 10vmin;
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.edit {
+  height: 7vmin;
+  width: 9vmin;
+  border-radius: 10px;
+  background-color: rgb(179, 173, 173);
+  box-shadow: 5px 5px 10px 3px rgb(0, 0, 0, 0.2);
+  transition: 0.5s;
+  outline: none;
+}
+.edit:hover {
+  transform: translate(-3px, -3px);
+}
+.edit:active {
+  transform: translate(0vmin, 0vmin);
+}
+.delete {
+  height: 7vmin;
+  width: 9vmin;
+  border-radius: 10px;
+  background-color: red;
+  outline: none;
+  box-shadow: 5px 5px 10px 3px rgb(0, 0, 0, 0.2);
+  transition: 0.5s;
+}
+.delete:hover {
+  transform: translate(-3px, -3px);
+}
+.delete:active {
+  transform: translate(0vmin, 0vmin);
+}

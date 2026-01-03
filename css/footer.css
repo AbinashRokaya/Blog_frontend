@@ -1,0 +1,10 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.footer {
+  height: 20vmin;
+  /* bottom: 0; */
+  background-color: rgb(201, 199, 199);
+}

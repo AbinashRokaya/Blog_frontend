@@ -1,0 +1,112 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+main {
+  margin: 100px;
+}
+/* .container {
+  
+  height: 100vh;
+
+  width: 100%;
+
+  background-color: red;
+ 
+} */
+.write_comm {
+  /* height: 40vmin; */
+  /* margin: 5px; */
+  width: 100%;
+  overflow: auto;
+  /* display: flex; */
+}
+.total {
+  /* height: 10vmin; */
+  margin: 1rem;
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: center;
+  align-items: center;
+  gap: 1vmin;
+  /* background-color: red; */
+}
+.user {
+  margin: 1rem;
+  height: 10vmin;
+  width: 10vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profile {
+  width: 80%;
+  height: 8vmin;
+  border-radius: 3rem;
+  background-color: gray;
+}
+.comment {
+  display: flex;
+  flex-direction: column;
+  height: 40vmin;
+  width: 80%;
+  background-color: rgb(233, 230, 230);
+  position: fixed;
+  bottom: 10px;
+  border-radius: 1rem;
+  /* overflow: auto; */
+  /* position: relative; */
+  /* white-space: nowrap; */
+  /* overflow-x: scroll; */
+  /* overflow: hidden; */
+  /* scroll-behavior: auto; */
+}
+.com {
+  /* height: 5vmin; */
+  margin-right: 20px;
+  margin-left: 20px;
+  margin-top: 10px;
+  border-radius: 1rem;
+  width: 120vmin;
+
+  /* padding: 10px; */
+  /* background-color: blue; */
+}
+.hide {
+  display: none;
+}
+
+.user_com {
+  width: 100%;
+  background-color: rgb(121, 120, 120);
+  height: 20vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* position: static; */
+}
+#textarea {
+  border-radius: 0.5rem;
+  border: none;
+  outline: none;
+}
+.btn_submit {
+  height: 5vmin;
+  width: 10%;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.btn_submit:hover {
+  transform: translate(-2px, -2px);
+}
+.btn_submit:active {
+  transform: translate(0px, 0px);
+}
+#form_comment {
+  display: flex;
+  gap: 3vmin;
+}
+.p1 {
+  font-family: sans-serif;
+}
