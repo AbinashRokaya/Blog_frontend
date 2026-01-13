@@ -28,6 +28,16 @@ fetch(get_url, {
     textarea.innerHTML = data["content"];
   })
   .catch((error) => {
+    errors.classList.remove("error_hide");
+    main.classList.add("opacity");
+
+    error_p.innerHTML = error.message;
+    setTimeout(() => {
+      errors.classList.add("error_hide");
+      main.classList.remove("opacity");
+
+      // error_p.innerHTML = error.message;
+    }, 5000);
     console.error("Error:", error.message);
   });
 
@@ -73,6 +83,16 @@ document.getElementById("blogForm").addEventListener("submit", function (e) {
       .then((res) => res.json())
       .then((data) => console.log(data))
       .catch((error) => {
+        errors.classList.remove("error_hide");
+        main.classList.add("opacity");
+
+        error_p.innerHTML = error.message;
+        setTimeout(() => {
+          errors.classList.add("error_hide");
+          main.classList.remove("opacity");
+
+          // error_p.innerHTML = error.message;
+        }, 5000);
         console.log(error);
       });
   }

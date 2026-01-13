@@ -34,6 +34,16 @@ fetch(get_url, {
     // console.log(data);
   })
   .catch((error) => {
+    errors.classList.remove("error_hide");
+    main.classList.add("opacity");
+
+    error_p.innerHTML = error.message;
+    setTimeout(() => {
+      errors.classList.add("error_hide");
+      main.classList.remove("opacity");
+
+      // error_p.innerHTML = error.message;
+    }, 5000);
     console.error("Error:", error.message);
   });
 
@@ -50,9 +60,6 @@ fetch(like_url, {
     return response.json();
   })
   .then((data) => {
-    console.log("abinash");
-    console.log(data["msg"]);
-    console.log(data["total"]);
     like_p.innerText = data["total"];
     if (data["msg"] == "true") {
       i.style.color = "rgb(72, 191, 238)";
@@ -61,6 +68,16 @@ fetch(like_url, {
     }
   })
   .catch((error) => {
+    errors.classList.remove("error_hide");
+    main.classList.add("opacity");
+
+    error_p.innerHTML = error.message;
+    setTimeout(() => {
+      errors.classList.add("error_hide");
+      main.classList.remove("opacity");
+
+      // error_p.innerHTML = error.message;
+    }, 5000);
     console.error("Error:", error.message);
   });
 
@@ -82,6 +99,16 @@ i.addEventListener("click", (e) => {
       }
     })
     .catch((error) => {
+      errors.classList.remove("error_hide");
+      main.classList.add("opacity");
+
+      error_p.innerHTML = error.message;
+      setTimeout(() => {
+        errors.classList.add("error_hide");
+        main.classList.remove("opacity");
+
+        // error_p.innerHTML = error.message;
+      }, 5000);
       console.log(error);
     });
   // location.reload();
@@ -137,6 +164,16 @@ icon_comment.addEventListener("click", (e) => {
         console.log(data.comment_list.length);
       })
       .catch((error) => {
+        errors.classList.remove("error_hide");
+        main.classList.add("opacity");
+
+        error_p.innerHTML = error.message;
+        setTimeout(() => {
+          errors.classList.add("error_hide");
+          main.classList.remove("opacity");
+
+          // error_p.innerHTML = error.message;
+        }, 5000);
         console.error("Error:", error.message);
       });
   } else {
@@ -159,6 +196,16 @@ document.getElementById("form_comment").addEventListener("submit", (e) => {
       console.log(data);
     })
     .catch((error) => {
+      errors.classList.remove("error_hide");
+      main.classList.add("opacity");
+
+      error_p.innerHTML = error.message;
+      setTimeout(() => {
+        errors.classList.add("error_hide");
+        main.classList.remove("opacity");
+
+        // error_p.innerHTML = error.message;
+      }, 5000);
       console.log(error);
     });
   // textarea.value = "";
@@ -181,5 +228,15 @@ fetch(comment_total_url, {
     comment_p.innerText = data.total_comment;
   })
   .catch((error) => {
+    errors.classList.remove("error_hide");
+    main.classList.add("opacity");
+
+    error_p.innerHTML = error.message;
+    setTimeout(() => {
+      errors.classList.add("error_hide");
+      main.classList.remove("opacity");
+
+      // error_p.innerHTML = error.message;
+    }, 5000);
     console.error("Error:", error.message);
   });

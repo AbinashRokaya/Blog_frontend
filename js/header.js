@@ -1,8 +1,7 @@
 const header = document.querySelector("head");
 
 const userD = JSON.parse(localStorage.getItem("userData"));
-if (userD.user_detail.role == "author") {
-}
+
 const taskHTML = `
        <nav class="nav">
         <div class="lg">
@@ -15,7 +14,7 @@ const taskHTML = `
 header.insertAdjacentHTML("afterend", taskHTML);
 const nav = document.querySelector(".lg");
 
-if (userD.user_detail.role == "author") {
+if (userD.user_detail.role == "author" || userD.user_detail.role == "admin") {
   const navHTML = `<div class="aut-bl">
             <button  class="author-blog edit">edit</button>
             <button  class="author-blog create">create</button>
@@ -38,6 +37,20 @@ if (userD.user_detail.role == "author") {
       }, 200);
     });
   }
+}
+if (userD.user_detail.role == "admin") {
+  // console.log(userD.user_detail.role);
+  const adminHTML = `<button  class="author-blog admin">Admin</button>`;
+  const auth_bl = document.querySelector(".aut-bl");
+  auth_bl.insertAdjacentHTML("beforeend", adminHTML);
+}
+const admin = document.querySelector(".admin");
+if (admin) {
+  admin.addEventListener("click", (e) => {
+    setTimeout(() => {
+      window.location.href = "/html/admin.html";
+    }, 200);
+  });
 }
 const lg = document.querySelector(".lg");
 lg.addEventListener("click", (e) => {

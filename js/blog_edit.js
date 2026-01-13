@@ -44,6 +44,16 @@ fetch(post_url, {
     // });
   })
   .catch((error) => {
+    errors.classList.remove("error_hide");
+    main.classList.add("opacity");
+
+    error_p.innerHTML = error.message;
+    setTimeout(() => {
+      errors.classList.add("error_hide");
+      main.classList.remove("opacity");
+
+      // error_p.innerHTML = error.message;
+    }, 5000);
     console.error("Error:", error.message);
   });
 
@@ -81,6 +91,16 @@ container.addEventListener("click", (e) => {
         // console.log(data);
       })
       .catch((error) => {
+        errors.classList.remove("error_hide");
+        main.classList.add("opacity");
+
+        error_p.innerHTML = error.message;
+        setTimeout(() => {
+          errors.classList.add("error_hide");
+          main.classList.remove("opacity");
+
+          // error_p.innerHTML = error.message;
+        }, 5000);
         console.error("Error:", error.message);
       });
   }

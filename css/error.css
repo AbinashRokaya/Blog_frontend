@@ -1,0 +1,32 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.opacity {
+  opacity: 10%;
+}
+
+.error {
+  display: flex;
+
+  height: 20vh;
+  width: 80%;
+  background-color: rgb(175, 173, 173);
+  position: fixed;
+  top: 40%;
+  left: 10%;
+  border-radius: 1rem;
+  justify-content: center;
+  align-items: center;
+
+  /* right: 10px; */
+  /* top: 500px; */
+}
+.error_hide {
+  display: none;
+}
+.error_p {
+  color: rgb(214, 31, 31);
+  font-size: 1.5rem;
+  font-family: sans-serif;
+}
